@@ -1,0 +1,1 @@
+bucket_name = "moiz-static-site-2026-001"
